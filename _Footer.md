@@ -1,0 +1,1 @@
+*© 2020 [brgsmemes123](https://instagram.com/brgsmemes123) and the other wiki contributors 🐿️. All rights reserved.*
